@@ -6,122 +6,148 @@
 <title>許為舜｜資料分析作品集</title>
 <meta name="description" content="輔仁大學統計資訊學系許為舜的數位簡歷與機器學習作品集">
 <style>
-:root{--ink:#1d2b2f;--sub:#56666b;--line:#dde5e5;--bg:#f6f8f7;--card:#fff;--main:#1f6f69;--accent:#c4541a}
+:root{--ink:#1d2b2f;--sub:#506065;--line:#d7e0e0;--bg:#f6f8f7;--main:#1f6f69;--accent:#b84c15}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:58px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.7 "Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif}
 a{color:var(--main)}
-.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
-nav{position:sticky;top:0;z-index:2;background:rgba(246,248,247,.96);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;gap:20px;align-items:center;height:52px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:26px;align-items:center;height:58px}
 nav b{margin-right:auto}
-nav a{color:var(--sub);text-decoration:none;font-size:15px}
+nav a{color:var(--sub);text-decoration:none;padding:4px 0;border-bottom:3px solid transparent}
 nav a:hover{color:var(--main)}
-header{padding:64px 0 44px}
-h1{font-size:44px;line-height:1.2;margin:0 0 6px}
-.role{font-size:19px;color:var(--main);font-weight:700;margin:0 0 16px}
-header p.intro{max-width:660px;margin:0 0 22px}
-.btn{display:inline-block;padding:9px 18px;border-radius:6px;background:var(--main);color:#fff;text-decoration:none;font-weight:700;margin:0 8px 8px 0}
-.btn.line{background:none;color:var(--main);box-shadow:inset 0 0 0 1.5px var(--main)}
-section{padding:40px 0;border-top:1px solid var(--line)}
-h2{font-size:27px;margin:0 0 6px}
-.lead{color:var(--sub);margin:0 0 24px}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
-.cols h3{margin:0 0 4px;font-size:17px}
-.cols p{margin:0;color:var(--sub);font-size:15px}
-.feature{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;align-items:center}
-.feature img{width:100%;display:block}
-.feature h3{font-size:21px;margin:0 0 8px;line-height:1.45}
-.feature p{margin:0 0 12px}
-table{border-collapse:collapse;width:100%;font-size:15px;margin:0 0 14px}
-th,td{text-align:left;padding:6px 4px;border-bottom:1px solid var(--line)}
+nav a.now{color:var(--main);font-weight:700;border-color:var(--main)}
+header{padding:70px 0 54px}
+h1{font-size:62px;line-height:1.15;margin:0 0 10px}
+.role{font-size:25px;color:var(--main);font-weight:700;margin:0 0 18px}
+.intro{font-size:21px;max-width:760px;margin:0}
+section{padding:46px 0 54px;border-top:1px solid var(--line)}
+h2{font-size:36px;line-height:1.35;margin:0 0 6px}
+.lead{color:var(--sub);margin:0 0 28px;font-size:20px}
+h3{font-size:25px;margin:44px 0 16px;scroll-margin-top:70px}
+.lead+h3{margin-top:0}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.cols h3{font-size:22px;margin:0 0 4px}
+.cols p{margin:0}
+.exp{margin:38px 0 0;padding:26px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.exp h3{font-size:22px;margin:0 0 4px}
+.exp p{margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--main);box-shadow:0 0 0 2px var(--main)}
+.card img{width:100%;height:270px;object-fit:contain;padding:12px;border-bottom:1px solid var(--line)}
+.card.flat img{height:170px}
+.card div{padding:16px 22px 20px}
+.card small{color:var(--sub);font-size:16px}
+h4{font-size:23px;line-height:1.4;margin:0 0 4px}
+h4 i{font-style:normal;color:var(--main);margin-right:12px}
+.card p{margin:0 0 8px}
+.card strong{color:var(--accent);font-size:20px}
+.git{margin:24px 0 0}
+.two{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:34px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px 28px}
+.two img{width:100%;display:block}
+table{border-collapse:collapse;width:100%;margin:0 0 16px}
+th,td{text-align:left;padding:9px 4px;border-bottom:1px solid var(--line)}
 td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
-.card:hover{border-color:var(--main)}
-.card img{width:100%;height:172px;object-fit:contain;background:#fff;padding:10px;border-bottom:1px solid var(--line)}
-.card div{padding:14px 18px 18px;display:flex;flex-direction:column;flex:1}
-.card small{color:var(--sub)}
-.card h3{margin:2px 0 6px;font-size:18px;line-height:1.4}
-.card p{margin:0 0 12px;font-size:15px;color:var(--sub)}
-.card strong{margin-top:auto;color:var(--accent);font-size:15px}
-.exp{margin:0;padding:0;list-style:none}
-.exp li{padding:14px 0;border-bottom:1px solid var(--line)}
-.exp li:last-child{border:0}
-.exp b{display:block;font-size:17px}
-.exp span{color:var(--sub)}
-footer{padding:26px 0 44px;color:var(--sub);font-size:14px;border-top:1px solid var(--line)}
-@media(max-width:820px){.cols,.grid,.feature{grid-template-columns:minmax(0,1fr)}h1{font-size:36px}header{padding:42px 0 30px}nav .wrap{gap:15px}}
+tr.win td{font-weight:700;color:var(--main)}
+svg{display:block;width:100%;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px}
+.btn{display:inline-block;padding:10px 22px;border-radius:6px;background:var(--main);color:#fff;text-decoration:none;font-weight:700}
+.learn{margin:0;padding:0;list-style:none;font-size:25px}
+.learn li{padding:10px 0}
+footer{padding:24px 0 60px;color:var(--sub);border-top:1px solid var(--line);font-size:17px}
+@media(max-width:820px){body{font-size:17px}.wrap{padding:0 20px}.cols,.grid,.exp,.two{grid-template-columns:minmax(0,1fr)}h1{font-size:42px}h2{font-size:28px}.role{font-size:20px}.intro,.lead{font-size:18px}.learn{font-size:19px}header{padding:44px 0 36px}.card img,.card.flat img{height:auto;max-height:240px}.two{padding:18px}nav b{display:none}nav .wrap{gap:14px;font-size:15px;justify-content:space-between}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>許為舜</b><a href="#skills">技能</a><a href="#project">自主分析</a><a href="#works">課程作業</a><a href="#exp">經歷</a></div></nav>
-
+<nav><div class="wrap"><b>許為舜</b><a href="#about">關於我</a><a href="#works">課程作業</a><a href="#project">自主分析</a><a href="#learn">心得</a></div></nav>
 <div class="wrap">
+
 <header>
   <h1>許為舜</h1>
-  <!-- 【可修改】科系、年級 -->
   <p class="role">輔仁大學 統計資訊學系 四年級｜412421240</p>
-  <!-- 【可修改】自我介紹 -->
-  <p class="intro">我用 R 和 Python 做資料分析，從整理資料、建立模型到解釋結果。這裡收錄我在機器學習課程的作業，以及一份自己找資料完成的台灣用電量預測。每份作品都附上程式、圖表和結果說明。</p>
-  <a class="btn" href="#project">看自主分析</a><a class="btn line" href="https://github.com/kimzson">GitHub</a>
+  <p class="intro">我用 R 和 Python 做資料分析，從整理資料、建立模型到解釋結果。這裡是我的數位簡歷和機器學習作品。</p>
 </header>
 
-<section id="skills">
-  <h2>技能</h2>
-  <p class="lead">都有對應的作品可以查看。</p>
+<section id="about">
+  <h2>關於我</h2>
+  <p class="lead">這些技能都有對應的作品可以看。</p>
   <div class="cols">
-    <div><h3>程式與工具</h3><p>R（rpart、randomForest、xgboost、ggplot2）、Python（pandas、scikit-learn、statsmodels、Keras）、Git 與 GitHub</p></div>
-    <div><h3>分析方法</h3><p>決策樹、隨機森林、XGBoost、LDA／QDA／SVM、K-means 與階層式分群、PCA／t-SNE／UMAP</p></div>
-    <div><h3>時間序列與深度學習</h3><p>SARIMA、RNN／LSTM／GRU、卷積神經網路</p></div>
+    <div><h3>程式與工具</h3><p>R、Python<br>Git 與 GitHub</p></div>
+    <div><h3>分析方法</h3><p>決策樹、隨機森林、XGBoost<br>SVM、分群、降維</p></div>
+    <div><h3>時間序列與深度學習</h3><p>SARIMA<br>RNN、LSTM、CNN</p></div>
   </div>
-</section>
-
-<section id="project">
-  <h2>自主分析：台灣每月用電量預測</h2>
-  <p class="lead">資料來自經濟部能源署，2007 年 1 月至 2026 年 10 月，共 238 個月。</p>
-  <div class="feature">
-    <img src="works/08-power-forecast/images/forecast.png" alt="台灣用電量 24 個月預測與實際值比較圖">
-    <div>
-      <h3>最近兩年，「拿去年同月來猜」比 SARIMA 更準</h3>
-      <table>
-        <tr><th>模型（最後 24 個月）</th><th>平均誤差 MAPE</th></tr>
-        <tr><td>季節天真（去年同月）</td><td>1.97%</td></tr>
-        <tr><td>SARIMA</td><td>2.76%</td></tr>
-        <tr><td>天真（最後一個月）</td><td>9.65%</td></tr>
-      </table>
-      <p>但換成過去 8 個不同年度來測，SARIMA 贏了 5 次，平均誤差也較小。只看一個測試期，很容易下錯結論。</p>
-      <a href="https://github.com/kimzson/kimzson.github.io/tree/main/works/08-power-forecast">查看程式與完整說明</a>
-    </div>
+  <div class="exp">
+    <div><h3>專題：數據科學科普網站</h3><p>用互動網頁介紹 K-means、迴歸、決策樹與資料視覺化，讓沒有統計背景的人也能看懂。<a target="_blank" rel="noopener" href="https://statlulume-is-me.github.io/stat_1111/">開啟網站</a></p></div>
+    <div><h3>醫療大數據：憂鬱風險預測</h3><p>七人小組期末報告，以 RHMCD-20 資料集比較多種分類模型。</p></div>
   </div>
 </section>
 
 <section id="works">
   <h2>課程作業</h2>
-  <p class="lead">機器學習課程，2026 年秋季。點進去可以看程式、圖表與解讀。</p>
+  <p class="lead">點任何一張，就會打開 GitHub 上的程式、圖表和說明。</p>
+  <h3 id="g1">分類、預測與分群</h3>
   <div class="grid">
-    <a class="card" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/01-decision-tree"><img src="works/01-decision-tree/images/tree.png" alt="決策樹圖"><div><small>R</small><h3>決策樹：分辨三種企鵝</h3><p>比較較大樹、預剪枝與後剪枝，看簡單和準確怎麼取捨。</p><strong>4 個葉節點，測試正確率 95.05%</strong></div></a>
-    <a class="card" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/02-random-forest-clustering"><img src="works/02-random-forest-clustering/images/clusters.png" alt="K-means 分群散布圖"><div><small>R</small><h3>隨機森林與集群分析</h3><p>不告訴電腦品種，只靠身體測量值能分出什麼群？</p><strong>隨機森林 99／101 筆正確</strong></div></a>
-    <a class="card" href="https://github.com/kimzson/ensemble-learning-hw"><img src="works/ensemble_preview.png" alt="線性迴歸、隨機森林、XGBoost 預測比較圖"><div><small>R</small><h3>集成學習：預測球員薪資</h3><p>1986 年美國職棒資料，比較線性迴歸、隨機森林與 XGBoost。</p><strong>RMSE 從 0.63 降到 0.42</strong></div></a>
-    <a class="card" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/03-breast-cancer"><img src="works/03-breast-cancer/results/metric_comparison.png" alt="四種分類模型比較圖"><div><small>R</small><h3>乳癌良性與惡性分類</h3><p>LDA、QDA 與兩種 SVM，重點放在不要漏掉惡性腫瘤。</p><strong>QDA 與 Linear SVM 只漏判 1 筆</strong></div></a>
-    <a class="card" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/04-dimension-reduction"><img src="works/04-dimension-reduction/images/03_03.png" alt="PCA、t-SNE、UMAP 比較圖"><div><small>Python</small><h3>探索分析與降維</h3><p>把 64 維的手寫數字畫成平面圖，比較 PCA、t-SNE 與 UMAP。</p><strong>企鵝資料前兩個主成分保留 88.2%</strong></div></a>
-    <a class="card" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/05-cnn"><img src="works/05-cnn/images/2__10.png" alt="模型分錯的 T 恤與襯衫"><div><small>Python・Keras</small><h3>卷積神經網路</h3><p>同一個模型，題目換成長得很像的衣服，表現差多少？</p><strong>鞋子和包包錯 1 張，T 恤和襯衫錯 66 張</strong></div></a>
-    <a class="card" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/06-rnn-glucose"><img src="works/06-rnn-glucose/images/fig_03.png" alt="血糖預測與實際值比較圖"><div><small>Python</small><h3>RNN：預測 30 分鐘後的血糖</h3><p>比較 SimpleRNN、LSTM、GRU，再加入「一天中的時刻」。</p><strong>誤差比天真預測少 29%</strong></div></a>
-    <a class="card" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/07-time-series-co2"><img src="works/07-time-series-co2/images/fig_07.png" alt="二氧化碳濃度預測比較圖"><div><small>Python</small><h3>SARIMA 對上 LSTM</h3><p>同一份 CO₂ 資料、同一個測試期，深度學習一定比較好嗎？</p><strong>SARIMA 0.945，LSTM 1.731（RMSE）</strong></div></a>
-    <a class="card" href="https://github.com/kimzson/git-tutorial"><img src="works/git_preview.svg" alt="Git 提交流程示意圖"><div><small>Git</small><h3>Git 與 GitHub 版本控制</h3><p>建立儲存庫、提交修改，再同步到 GitHub。</p><strong>這個網站也放在 GitHub Pages</strong></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/01-decision-tree"><img src="works/01-decision-tree/images/tree.png" alt="決策樹圖"><div><small>R</small><h4><i>1</i>決策樹：分辨三種企鵝</h4><p>先看鰭長，再看嘴巴，一步一步判斷品種。</p><strong>101 筆答對 96 筆（95%）</strong></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/02-random-forest-clustering"><img src="works/02-random-forest-clustering/images/clusters.png" alt="分群散布圖"><div><small>R</small><h4><i>2</i>隨機森林與分群</h4><p>五百棵樹一起投票；再試試不給品種，能分出什麼群。</p><strong>隨機森林答對 99 筆（98%）</strong></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://github.com/kimzson/ensemble-learning-hw"><img src="works/ensemble_preview.png" alt="三種模型預測比較"><div><small>R</small><h4><i>3</i>集成學習：預測球員薪資</h4><p>比較線性迴歸、隨機森林與 XGBoost。</p><strong>誤差從 0.63 降到 0.42</strong></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/03-breast-cancer"><img src="works/03-breast-cancer/results/pca_plot.png" alt="乳癌資料 PCA 投影"><div><small>R</small><h4><i>4</i>乳癌良性與惡性分類</h4><p>LDA、QDA 與兩種 SVM，正確率都是 98.3%。</p><strong>漏判惡性：有的 2 筆，有的 1 筆</strong></div></a>
   </div>
+  <h3 id="g2">降維與影像</h3>
+  <div class="grid">
+    <a class="card flat" target="_blank" rel="noopener" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/04-dimension-reduction"><img src="works/04-dimension-reduction/images/03_03.png" alt="三種降維方法比較"><div><small>Python</small><h4><i>5</i>降維：PCA、t-SNE、UMAP</h4><p>每個手寫數字有 64 個數值，壓成一張平面圖。</p><strong>t-SNE 和 UMAP 分得比較開</strong></div></a>
+    <a class="card flat" target="_blank" rel="noopener" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/05-cnn"><img src="works/05-cnn/images/2__10.png" alt="模型分錯的衣服"><div><small>Python</small><h4><i>6</i>CNN：圖片辨識</h4><p>同一個模型，換成長得很像的衣服就變難了。</p><strong>鞋子和包包錯 1 張，T 恤和襯衫錯 66 張</strong></div></a>
+  </div>
+  <h3 id="g3">時間序列</h3>
+  <div class="grid">
+    <a class="card flat" target="_blank" rel="noopener" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/06-rnn-glucose"><img src="works/06-rnn-glucose/images/fig_03.png" alt="血糖預測圖"><div><small>Python</small><h4><i>7</i>RNN：預測 30 分鐘後的血糖</h4><p>LSTM 加入「一天中的時刻」之後最準。</p><strong>誤差比直接猜少 29%</strong></div></a>
+    <a class="card flat" target="_blank" rel="noopener" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/07-time-series-co2"><img src="works/07-time-series-co2/images/fig_07.png" alt="二氧化碳預測圖"><div><small>Python</small><h4><i>8</i>時間序列：SARIMA 對上 LSTM</h4><p>預測 CO₂ 濃度，深度學習不一定比較好。</p><strong>SARIMA 0.945，LSTM 1.731（誤差）</strong></div></a>
+  </div>
+  <p class="git"><b>Git 與 GitHub：</b>學會提交修改、同步到 GitHub，也用 GitHub Pages 架了這個網站。<a target="_blank" rel="noopener" href="https://github.com/kimzson/git-tutorial">看課堂練習</a></p>
 </section>
 
-<section id="exp">
-  <h2>經歷</h2>
-  <!-- 【可修改】其他經歷可以照同樣格式增加一個 <li> -->
-  <ul class="exp">
-    <li><b>專題：數據科學科普網站</b><span>團隊專題。用互動網頁和動畫介紹 K-means、迴歸、決策樹與資料視覺化，讓沒有統計背景的人也能看懂。<a href="https://statlulume-is-me.github.io/stat_1111/">開啟網站</a></span></li>
-    <li><b>醫療大數據期末報告：憂鬱風險預測</b><span>七人小組專案。以 RHMCD-20 資料集比較多種分類模型。</span></li>
+<section id="project">
+  <h2>自主分析：台灣每個月的用電量，猜得準嗎？</h2>
+  <p class="lead">經濟部能源署資料，2007 年 1 月至 2026 年 10 月，共 238 個月。</p>
+  <div class="two">
+    <img src="works/08-power-forecast/images/forecast.png" alt="台灣用電量 24 個月預測與實際值比較圖">
+    <div>
+      <table>
+        <tr><th>最近 24 個月</th><th>平均誤差</th></tr>
+        <tr class="win"><td>直接拿去年同月來猜</td><td>1.97%</td></tr>
+        <tr><td>SARIMA</td><td>2.76%</td></tr>
+        <tr><td>一直用最後一個月來猜</td><td>9.65%</td></tr>
+      </table>
+      <a class="btn" target="_blank" rel="noopener" href="https://github.com/kimzson/kimzson.github.io/tree/main/works/08-power-forecast">看程式與完整說明</a>
+    </div>
+  </div>
+  <h3 id="p2">換 8 個年度再測，SARIMA 贏了 5 次</h3>
+  <svg viewBox="0 0 1100 396" role="img" aria-label="8 個年度的預測誤差比較" fill="#1d2b2f"><rect x="330" y="4" width="20" height="20" fill="#1f6f69"/><text x="358" y="21" font-size="20">SARIMA</text><rect x="480" y="4" width="20" height="20" fill="#9fb3b3"/><text x="508" y="21" font-size="20">去年同月（越矮越準）</text><rect x="30" y="282" width="46" height="58" fill="#1f6f69"/><rect x="80" y="270" width="46" height="70" fill="#9fb3b3"/><text x="53" y="275" text-anchor="middle" font-size="18">243</text><text x="103" y="263" text-anchor="middle" font-size="18">291</text><text x="78" y="365" text-anchor="middle" font-size="18" fill="#56666b">2018/11 起</text><text x="78" y="389" text-anchor="middle" font-size="18" font-weight="700" fill="#1f6f69">SARIMA 贏</text><rect x="163" y="171" width="46" height="169" fill="#1f6f69"/><rect x="213" y="148" width="46" height="192" fill="#9fb3b3"/><text x="186" y="164" text-anchor="middle" font-size="18">703</text><text x="236" y="141" text-anchor="middle" font-size="18">802</text><text x="211" y="365" text-anchor="middle" font-size="18" fill="#56666b">2019/11 起</text><text x="211" y="389" text-anchor="middle" font-size="18" font-weight="700" fill="#1f6f69">SARIMA 贏</text><rect x="296" y="202" width="46" height="138" fill="#1f6f69"/><rect x="346" y="60" width="46" height="280" fill="#9fb3b3"/><text x="319" y="195" text-anchor="middle" font-size="18">576</text><text x="369" y="53" text-anchor="middle" font-size="18">1166</text><text x="344" y="365" text-anchor="middle" font-size="18" fill="#56666b">2020/11 起</text><text x="344" y="389" text-anchor="middle" font-size="18" font-weight="700" fill="#1f6f69">SARIMA 贏</text><rect x="429" y="99" width="46" height="241" fill="#1f6f69"/><rect x="479" y="170" width="46" height="170" fill="#9fb3b3"/><text x="452" y="92" text-anchor="middle" font-size="18">1004</text><text x="502" y="163" text-anchor="middle" font-size="18">710</text><text x="477" y="365" text-anchor="middle" font-size="18" fill="#56666b">2021/11 起</text><text x="477" y="389" text-anchor="middle" font-size="18" font-weight="700" fill="#c4541a">去年同月贏</text><rect x="562" y="150" width="46" height="190" fill="#1f6f69"/><rect x="612" y="167" width="46" height="173" fill="#9fb3b3"/><text x="585" y="143" text-anchor="middle" font-size="18">793</text><text x="635" y="160" text-anchor="middle" font-size="18">721</text><text x="610" y="365" text-anchor="middle" font-size="18" fill="#56666b">2022/11 起</text><text x="610" y="389" text-anchor="middle" font-size="18" font-weight="700" fill="#c4541a">去年同月贏</text><rect x="695" y="196" width="46" height="144" fill="#1f6f69"/><rect x="745" y="127" width="46" height="213" fill="#9fb3b3"/><text x="718" y="189" text-anchor="middle" font-size="18">599</text><text x="768" y="120" text-anchor="middle" font-size="18">886</text><text x="743" y="365" text-anchor="middle" font-size="18" fill="#56666b">2023/11 起</text><text x="743" y="389" text-anchor="middle" font-size="18" font-weight="700" fill="#1f6f69">SARIMA 贏</text><rect x="828" y="151" width="46" height="189" fill="#1f6f69"/><rect x="878" y="180" width="46" height="160" fill="#9fb3b3"/><text x="851" y="144" text-anchor="middle" font-size="18">789</text><text x="901" y="173" text-anchor="middle" font-size="18">667</text><text x="876" y="365" text-anchor="middle" font-size="18" fill="#56666b">2024/11 起</text><text x="876" y="389" text-anchor="middle" font-size="18" font-weight="700" fill="#c4541a">去年同月贏</text><rect x="961" y="212" width="46" height="128" fill="#1f6f69"/><rect x="1011" y="191" width="46" height="149" fill="#9fb3b3"/><text x="984" y="205" text-anchor="middle" font-size="18">532</text><text x="1034" y="184" text-anchor="middle" font-size="18">621</text><text x="1009" y="365" text-anchor="middle" font-size="18" fill="#56666b">2025/11 起</text><text x="1009" y="389" text-anchor="middle" font-size="18" font-weight="700" fill="#1f6f69">SARIMA 贏</text><line x1="20" x2="1080" y1="340" y2="340" stroke="#56666b"/></svg>
+</section>
+
+<section id="learn">
+  <h2>我學到的三件事</h2>
+  <ul class="learn">
+    <li><b>先做簡單的基準。</b>複雜的模型不一定比較好。</li>
+    <li><b>看對指標。</b>正確率一樣，漏判的代價可能不同。</li>
+    <li><b>多測幾次再下結論。</b>只看一個測試期，很容易看錯。</li>
   </ul>
 </section>
 
 <footer>許為舜・輔仁大學　|　<a href="https://github.com/kimzson">github.com/kimzson</a></footer>
 </div>
+<script>
+(function(){
+  var a=[].slice.call(document.querySelectorAll('nav a'));
+  function f(){
+    var end=innerHeight+scrollY>=document.documentElement.scrollHeight-4,c=null;
+    a.forEach(function(x){if(document.querySelector(x.getAttribute('href')).getBoundingClientRect().top<innerHeight*.4)c=x});
+    if(end)c=a[a.length-1];
+    a.forEach(function(x){x.classList.toggle('now',x===c)});
+  }
+  addEventListener('scroll',f,{passive:true});f();
+})();
+</script>
 </body>
 </html>
