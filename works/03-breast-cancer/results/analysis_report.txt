@@ -1,0 +1,42 @@
+案例：乳癌良性與惡性分類
+資料檔： data/wdbc.csv 
+總筆數： 569 ；訓練： 454 ；測試： 115 
+類別次數：
+
+  B   M 
+357 212 
+訓練用特徵數： 30 ；PCA 維度： 5 
+
+模型比較（測試集）
+     Method Accuracy Sensitivity Specificity Precision    F1 BalancedAccuracy
+        LDA    0.983       0.953       1.000     1.000 0.976            0.977
+        QDA    0.983       0.977       0.986     0.977 0.977            0.981
+ SVM_Linear    0.983       0.977       0.986     0.977 0.977            0.981
+    SVM_RBF    0.983       0.953       1.000     1.000 0.976            0.977
+
+LDA
+      Predicted
+Actual  B  M
+     B 72  0
+     M  2 41
+
+QDA
+      Predicted
+Actual  B  M
+     B 71  1
+     M  1 42
+
+SVM_Linear
+      Predicted
+Actual  B  M
+     B 71  1
+     M  1 42
+
+SVM_RBF
+      Predicted
+Actual  B  M
+     B 72  0
+     M  2 41
+
+重要提醒：資料集表現不代表任何模型具有臨床診斷效力。
+調整 cost / gamma 時，應在訓練資料內以交叉驗證選參數。

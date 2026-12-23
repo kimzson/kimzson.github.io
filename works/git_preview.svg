@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" font-family="Consolas,monospace" font-size="15" fill="#1d2b2f">
+<path d="M50 120H370M130 120C160 120 160 60 190 60H250C280 60 280 120 310 120" fill="none" stroke="#1f6f69" stroke-width="4"/>
+<g fill="#fff" stroke="#1f6f69" stroke-width="4"><circle cx="50" cy="120" r="11"/><circle cx="130" cy="120" r="11"/><circle cx="310" cy="120" r="11"/><circle cx="370" cy="120" r="11"/></g>
+<g fill="#fff" stroke="#c4541a" stroke-width="4"><circle cx="190" cy="60" r="11"/><circle cx="250" cy="60" r="11"/></g>
+<text x="50" y="160" text-anchor="middle">commit</text><text x="220" y="34" text-anchor="middle">branch</text><text x="310" y="160" text-anchor="middle">merge</text><text x="372" y="96" text-anchor="middle">main</text>
+</svg>
